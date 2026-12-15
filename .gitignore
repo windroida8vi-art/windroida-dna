@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+settings.json
+state.json
+dns_backup.json
+tunnel.log
+error.log
+tun2socks.log
